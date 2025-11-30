@@ -36,14 +36,4 @@ Sono il creatore di un tool per scansionare le celle 2G/3G e 4G(con un focus, pe
 
 ---
 
-### 📊 Le mie statistiche GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BANCOMALTE&show_icons=true&theme=radical&locale=it" alt="Le mie statistiche GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BANCOMALTE&layout=compact&theme=radical&locale=it" alt="Linguaggi più usati" />
-</p>
-
----
-
-
 ⭐️ Buona giornata, e grazie per la visione!
