@@ -36,4 +36,4 @@ Sono il creatore di un tool per scansionare le celle 2G/3G e 4G(con un focus, pe
 
 ---
 
-⭐️ Buona giornata, e grazie per la visione!
+⭐️ Buona giornata e grazie per la visione!
