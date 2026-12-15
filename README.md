@@ -10,9 +10,9 @@ Sono il creatore di un tool per scansionare le celle 2G/3G e 4G(con un focus, pe
 ---
 
 ### 🚀 Chi sono
-- 🎓 Sto studiando **Ingegneria Informatica** presso **l'Università degli Studi di Salerno**.
-- 🔭 Attualmente sto lavorando a: Software **Gestione di una Biblioteca**, un gestionale completo in JavaFX, per il progetto dell'esame di Ingegneria del Software A.A. 2025/2026 .
-- 🌱 Sto approfondendo: **Design Patterns (MVC), UML e Software Architecture**.
+- 🎓 Ho studiando **Ingegneria Informatica** presso **l'Università degli Studi di Salerno**.
+- 🔭 Ho partecipato alla realizzazione del Software **Gestione di una Biblioteca**, un gestionale completo in JavaFX, per il progetto dell'esame di Ingegneria del Software A.A. 2025/2026 .
+- 🌱 Ho studiato **Design Patterns (MVC), UML e Software Architecture**.
 - 👯 Ho sviluppato: AllScan, un tool per scansionare le celle telefoniche, che trovi all'indirizzo <https://bancomalte.github.io>.
 - ⚡ Fun fact: **Adoro scoprire nuove cose, soprattutto concernenti le telecomunicazioni!**
 
