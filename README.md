@@ -1,39 +1,22 @@
-# Ciao, sono Gaetano Alessio! 👋
+# Gaetano Alessio Forino
 
-### Studente di Ingegneria Informatica | Java & C Developer | Tech Enthusiast | TLC Enthusiast
+Reti mobili 2G/4G/5G e RAN · Laurea triennale in Ingegneria Informatica all'Università di Salerno, curriculum Networks (110/110 e lode, 2026)
 
-Ciao!
-Benvenuto nel mio profilo GitHub! 
-Sono uno studente appassionato telecomunicazioni e del mondo tech in generale.
-Sono il creatore di un tool per scansionare le celle 2G/3G e 4G(con un focus, per queste ultime, sulla scansione degli eNodeB associati).
+Dal 2020 misuro le reti mobili dal telefono e posiziono gli impianti sulle mappe di CellMapper e LTEItaly, riconoscendo antenne e unità radio. Dall'a.a. 2026/27: magistrale in Ingegneria delle Telecomunicazioni e dei Media Digitali alla Federico II (iscrizione in corso).
 
----
+## Progetti
 
-### 🚀 Chi sono
-- 🎓 Ho studiando **Ingegneria Informatica** presso **l'Università degli Studi di Salerno**.
-- 🔭 Ho partecipato alla realizzazione del Software **Gestione di una Biblioteca**, un gestionale completo in JavaFX, per il progetto dell'esame di Ingegneria del Software A.A. 2025/2026 .
-- 🌱 Ho studiato **Design Patterns (MVC), UML e Software Architecture**.
-- 👯 Ho sviluppato: AllScan, un tool per scansionare le celle telefoniche, che trovi all'indirizzo <https://bancomalte.github.io>.
-- ⚡ Fun fact: **Adoro scoprire nuove cose, soprattutto concernenti le telecomunicazioni!**
+- **Misure su rete 5G NSA, fading e MIMO** (progetto di gruppo, 2025/26). Misure sul campo con Network Signal Guru su EN-DC (ancora LTE B3, NR n78 a 80 MHz); simulazioni MATLAB di CDMA, fading di Rayleigh e tecniche di combining.
+- **Site survey Wi-Fi** (2026). Misure con NetSpot, secondo access point e piano dei canali. Il limite a circa 90 Mbps dipendeva da un link a 100 Mbit/s, causato da un cavo crimpato male.
+- **Rete aziendale sicura con monitoraggio** (in coppia, 2026). Laboratorio in GNS3 con firewall IPFire, server Debian, LibreNMS via SNMP e VPN OpenVPN con PKI dedicata.
+- **GameShelf** (tirocinio al DIEM, 2026). Backend sviluppato in gruppo: integrazioni con Steam e IGDB, coda delle richieste secondo il pattern Queue-Based Load Leveling. [Repository](https://github.com/FreeWisp/GameShelf)
+- **AllScan** (progetto personale, dal 2019; partito da uno script di un amico). Stima della posizione delle celle 2G/3G/4G a partire da eNodeB e settore, con mappa e bande per operatore. [Online](https://gaetanoforino.it/allscan/) · [codice](https://github.com/AleTane04/allscan)
+- **Gestione Biblioteca** (progetto di gruppo, 2025/26). Gestionale in Java e JavaFX con MVC e Maven, documentato con UML e Doxygen. [Repository](https://github.com/AleTane04/IngegneriaDelSoftware_Gruppo16)
 
----
+## Strumenti
 
-### 🛠️ Tech Stack & Strumenti
+Network Signal Guru · Wireshark · NetSpot · CellMapper · GNS3 · MATLAB · Linux (CachyOS, Fedora, Ubuntu, Debian) · Java · C · SQL · JavaScript · Python (base) · Node.js · React Native · Git
 
-**Linguaggi**
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+## Contatti
 
-**Frontend & GUI**
-![JavaFX](https://img.shields.io/badge/JavaFX-GUI-blue?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-**Tools & IDE**
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![UML](https://img.shields.io/badge/UML-Design-ff69b4?style=for-the-badge)
-
----
-
-⭐️ Buona giornata e grazie per la visione!
+[gaetanoforino.it](https://gaetanoforino.it) · [LinkedIn](https://www.linkedin.com/in/gaetanoaforino/) · work@gaetanoforino.it
